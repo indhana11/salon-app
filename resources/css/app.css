@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom pastel-pink theme for auth pages and small overrides */
+:root{
+  --pink-50: #fff0f6;
+  --pink-100: #fde8f0;
+  --pink-200: #fcd3e6;
+  --pink-300: #f9b7d0;
+  --pink-400: #f48fb1;
+  --pink-500: #f06292;
+  --pink-700: #d81b60;
+}
+
+body {
+  background: linear-gradient(180deg, var(--pink-50), var(--pink-100));
+}
+
+/* Guest/auth card */
+.min-h-screen > .w-full.sm\:max-w-md {
+  background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(255,255,255,0.92));
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(216,27,96,0.06);
+  padding: 1.25rem;
+}
+
+/* Inputs */
+input, textarea, select {
+  border-radius: 8px;
+  border: 1px solid rgba(200,150,160,0.3);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(240,150,180,0.12);
+  border-color: var(--pink-400);
+}
+
+/* Buttons */
+.btn-pink {
+  background: linear-gradient(90deg,var(--pink-400),var(--pink-500));
+  color: white;
+  border-radius: 10px;
+  padding: .5rem 1rem;
+  box-shadow: 0 8px 16px rgba(240,120,160,0.12);
+}
+
+/* Small helper */
+.text-muted { color: rgba(0,0,0,0.55); }
